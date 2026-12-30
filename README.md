@@ -252,7 +252,7 @@ export default function AdminAnalyticsPage() {
 # Type check without emitting
 pnpm typecheck
 
-# Build ESM & CJS bundles + d.ts files
+# Build ESM bundles + d.ts files
 pnpm build
 ```
 
