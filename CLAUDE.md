@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Package manager is pnpm. There is no test suite.
 
-- `pnpm build` — wipes `dist/` then runs tsup (CJS + ESM + `.d.ts`)
+- `pnpm build` — wipes `dist/` then runs tsup (ESM + `.d.ts`)
 - `pnpm dev` — `tsup --watch`
 - `pnpm typecheck` — `tsc --noEmit` (also runs in `prepublishOnly`)
 - `pnpm lint` — `eslint src`

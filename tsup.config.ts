@@ -1,7 +1,7 @@
 import { defineConfig } from "tsup";
 
 const shared = {
-  format: ["cjs", "esm"] as ("cjs" | "esm")[],
+  format: ["esm"] as "esm"[],
   dts: true,
   sourcemap: false,
   splitting: false,
